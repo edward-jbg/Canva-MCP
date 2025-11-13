@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "zapier": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://actions.zapier.com/mcp/sk-ak-EXZ18H9vot4f3YrQgajNYdFlYi/sse"
+      ]
+    }
+  }
+}
